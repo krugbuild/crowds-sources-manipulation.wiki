@@ -1,1 +1,1 @@
-Welcome to the wiki-pop-quelle wiki!
+Methodische und technologische Ansätze finden sich in der [[Werkzeugsammlung]].
