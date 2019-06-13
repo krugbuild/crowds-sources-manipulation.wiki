@@ -20,3 +20,8 @@ Nicht angemeldete Bearbeiter werden in der Versiongeschichte mit ihrer IP protok
 ## [Wikipedia:Checkuser](https://de.wikipedia.org/wiki/Wikipedia:Checkuser)
 Während bei Änderungen durch nicht angemeldete User deren IP in der Versionsgeschichte gespeichert wird, ist uns bei angemeldeten Benutzern idR. nur deren Benutzername und ggf. deren Selbstdarstellung bekannt. Weitere Auswertungen (z.B. die Bestimmung der Herkunftsregion via IP-Lookup) werden somit verhindert. Auch besteht die Gefahr, dass Benutzer mit mehreren Accounts Änderungen durchführen ("Sockenpuppen", siehe auch [[Edit-War]]).
 Eine Möglichkeit, um mehr Informationen über Accounts zu erhalten ist die [Wikipedia:Checkuser-Funktion](https://de.wikipedia.org/wiki/Wikipedia:Checkuser). Da dieser Proezess jedoch nur für den Fall des Missbrauchs der Wikipedia vorgesehen ist und möglicherweise datenschutzsrechtliche Probleme birgt, dürfte er für historische Analysen derzeit bedeutungslos sein.
+
+# Visualisierung
+## [knight lab TimeLine](https://timeline.knightlab.com/)
+Zur darstellung der einzelnen Versionen eignet sich mgwl. das Webtool Timeline. Basis bildet dabei ein strukturiertes Google spreadsheet, in das die Daten übertragen werden müssen. Auf Basis dieses Dokuments wird dann automatisch eine Timeline erzeugt.
+Zu prüfen ist, in wiefern die Darstellung anpassbar ist, da unsere Daten, im Gegensatz zu den Beispieldaten, eher Zeitpunkte als -räume umfassen. Auch ist zu prüfen, ob die Mediawiki-Dif-Darstellung direkt in die Voransicht der Timeline übernommen werden kann.
