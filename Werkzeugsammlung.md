@@ -25,3 +25,10 @@ Eine Möglichkeit, um mehr Informationen über Accounts zu erhalten ist die [Wik
 ## [knight lab TimeLine](https://timeline.knightlab.com/)
 Zur darstellung der einzelnen Versionen eignet sich mgwl. das Webtool Timeline. Basis bildet dabei ein strukturiertes Google spreadsheet, in das die Daten übertragen werden müssen. Auf Basis dieses Dokuments wird dann automatisch eine Timeline erzeugt.
 Zu prüfen ist, in wiefern die Darstellung anpassbar ist, da unsere Daten, im Gegensatz zu den Beispieldaten, eher Zeitpunkte als -räume umfassen. Auch ist zu prüfen, ob die Mediawiki-Dif-Darstellung direkt in die Voransicht der Timeline übernommen werden kann.
+> Kaum geeignet da für wenige Datensätze mit viel Visualisierung gedacht (sk)
+
+## [R Studio](rstudio.org)
+Umfangreiche Datenanalyse und Statistiksoftware. Siehe auch [R > Wiki > ubuntuusers](https://wiki.ubuntuusers.de/R/). Eine mögliche Zeitleisten-Implementation findet sich in diesem [Blogpost](http://benalexkeen.com/creating-a-timeline-graphic-using-r-and-ggplot2/).
+
+## [Observable](https://observablehq.com/)
+Plattform mit js Containern zur direkten Datenmanipulation und -visualisierung. 
