@@ -27,7 +27,7 @@ Zur darstellung der einzelnen Versionen eignet sich mgwl. das Webtool Timeline. 
 Zu prüfen ist, in wiefern die Darstellung anpassbar ist, da unsere Daten, im Gegensatz zu den Beispieldaten, eher Zeitpunkte als -räume umfassen. Auch ist zu prüfen, ob die Mediawiki-Dif-Darstellung direkt in die Voransicht der Timeline übernommen werden kann.
 > Kaum geeignet da für wenige Datensätze mit viel Visualisierung gedacht (sk)
 
-## [R Studio](rstudio.org)
+## [R Studio](https://www.rstudio.com)
 Umfangreiche Datenanalyse und Statistiksoftware. Siehe auch [R > Wiki > ubuntuusers](https://wiki.ubuntuusers.de/R/). Eine mögliche Zeitleisten-Implementation findet sich in diesem [Blogpost](http://benalexkeen.com/creating-a-timeline-graphic-using-r-and-ggplot2/).
 
 ## [Observable](https://observablehq.com/)
