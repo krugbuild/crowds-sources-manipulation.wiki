@@ -32,3 +32,7 @@ Umfangreiche Datenanalyse und Statistiksoftware. Siehe auch [R > Wiki > ubuntuus
 
 ## [Observable](https://observablehq.com/)
 Plattform mit js Containern zur direkten Datenmanipulation und -visualisierung. 
+
+# Präsentation
+## [hackmd.io](https://hackmd.io/)
+Online Markdown-Editor mit vielen Funktionen.
