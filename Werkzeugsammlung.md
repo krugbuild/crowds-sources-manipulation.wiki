@@ -33,6 +33,11 @@ Umfangreiche Datenanalyse und Statistiksoftware. Siehe auch [R > Wiki > ubuntuus
 ## [Observable](https://observablehq.com/)
 Plattform mit js Containern zur direkten Datenmanipulation und -visualisierung. 
 
+## [pandoc](https://pandoc.org/)
+Tool zur Konvertierung von Markdown in andere Formate. 
+Kann direkt aus den Ubuntu-Repositorien installiert werden `sudo apt-get install pandoc`.
+Zur Erzeugung von .pdf muss das Paket texlive installiert werden `sudo apt-get install texlive`.
+
 # Präsentation
 ## [hackmd.io](https://hackmd.io/)
 Online Markdown-Editor mit vielen Funktionen.
